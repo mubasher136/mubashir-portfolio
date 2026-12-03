@@ -68,7 +68,7 @@ export default function Contact() {
     {
       icon: Github,
       label: "GitHub",
-      url: "https://github.com/mubasher142",
+      url: "https://github.com/mubasher136",
     },
     {
       icon: Linkedin,

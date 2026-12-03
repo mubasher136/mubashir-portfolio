@@ -82,7 +82,7 @@ export default function Home() {
         {/* Social Links */}
         <div className="flex justify-center gap-4">
           <a
-            href="https://github.com/mubasher142"
+            href="https://github.com/mubasher136"
             target="_blank"
             rel="noopener noreferrer"
             className="p-3 rounded-full bg-card hover:bg-accent hover:text-accent-foreground transition-all duration-300 shadow-soft hover:shadow-lg hover:scale-110"

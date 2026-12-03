@@ -20,7 +20,7 @@ export default function Projects()
         title: "Persistent Multi-Document RAG Chat System",
         description:
           "Persistent multi-document RAG (Retrieval-Augmented Generation) system with streaming AI responses, semantic retrieval, source-grounded answers, live PDF interaction, reranking, and intelligent document analysis using FastAPI, React, LangChain, FAISS, Ollama, and Gemini API.",
-        image: "https://github.com/mubasher142/multi-rag-chat/blob/main/screenshots/Screenshot%202026-05-12%20111922.png?raw=true",
+        image: "https://github.com/mubasher136/multi-rag-chat/blob/main/screenshots/Screenshot%202026-05-12%20111922.png?raw=true",
         tags: [
           "RAG",
           "FastAPI",
@@ -29,7 +29,7 @@ export default function Projects()
           "Ollama",
           "AI"
         ],
-        github: "https://github.com/mubasher142/multi-rag-chat",
+        github: "https://github.com/mubasher136/multi-rag-chat",
 },
 
     {
@@ -40,7 +40,7 @@ export default function Projects()
       image:
         "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&h=300&fit=crop",
       tags: ["EDA", "Python", "Pandas"],
-      github: "https://github.com/mubasher142/google-playstore-eda",
+      github: "https://github.com/mubasher136/google-playstore-eda",
       demo: "https://demo.example.com/google-playstore-eda",
     },
     {
@@ -51,7 +51,7 @@ export default function Projects()
       image:
         "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=500&h=300&fit=crop",
       tags: ["EDA", "Python", "Data Visualization"],
-      github: "https://github.com/mubasher142/netflix-movie-analysis",
+      github: "https://github.com/mubasher136/netflix-movie-analysis",
       demo: "https://demo.example.com/netflix-movies-eda",
     },
     {
@@ -62,7 +62,7 @@ export default function Projects()
       image:
         "https://github.com/Riya-Manoj/Amazon-Sales-Data-Analysis-Power-BI-Dashboard/raw/main/Amazon_Sales_Analysis.png",
       tags: ["Power BI", "Dashboard", "Analytics"],
-      github: "https://github.com/mubasher142/amazon-sales-powerbi-dashboard",
+      github: "https://github.com/mubasher136/amazon-sales-powerbi-dashboard",
       demo: "https://demo.example.com/amazon-sales-analytics",
     },
     {
