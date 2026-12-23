@@ -1,7 +1,8 @@
 import { useState } from "react";
 import { ExternalLink, Github } from "lucide-react";
-// import { Button } from "@/components/ui/button";
-import { Button } from "../components/ui/button";
+import { Button } from "@/components/ui/button";
+import PageHero from "@/components/PageHero";
+
 interface Project {
   id: number;
   title: string;
@@ -12,25 +13,24 @@ interface Project {
   demo?: string;
 }
 
-export default function Projects()  
-{
+export default function Projects() {
   const projects: Project[] = [
-      {
-        id: 1,
-        title: "Persistent Multi-Document RAG Chat System",
-        description:
-          "Persistent multi-document RAG (Retrieval-Augmented Generation) system with streaming AI responses, semantic retrieval, source-grounded answers, live PDF interaction, reranking, and intelligent document analysis using FastAPI, React, LangChain, FAISS, Ollama, and Gemini API.",
-        image: "https://github.com/mubasher136/multi-rag-chat/blob/main/screenshots/Screenshot%202026-05-12%20111922.png?raw=true",
-        tags: [
-          "RAG",
-          "FastAPI",
-          "React",
-          "LangChain",
-          "Ollama",
-          "AI"
-        ],
-        github: "https://github.com/mubasher136/multi-rag-chat",
-},
+    {
+      id: 1,
+      title: "Persistent Multi-Document RAG Chat System",
+      description:
+        "Persistent multi-document RAG (Retrieval-Augmented Generation) system with streaming AI responses, semantic retrieval, source-grounded answers, live PDF interaction, reranking, and intelligent document analysis using FastAPI, React, LangChain, FAISS, Ollama, and Gemini API.",
+      image: "https://github.com/mubasher136/multi-rag-chat/blob/main/screenshots/Screenshot%202026-05-12%20111922.png?raw=true",
+      tags: [
+        "RAG",
+        "FastAPI",
+        "React",
+        "LangChain",
+        "Ollama",
+        "AI"
+      ],
+      github: "https://github.com/mubasher136/multi-rag-chat",
+    },
 
     {
       id: 2,
@@ -91,23 +91,17 @@ export default function Projects()
     selectedCategory === "All"
       ? projects
       : projects.filter((project) =>
-          project.tags.some((tag) =>
-            tag.toLowerCase().includes(selectedCategory.toLowerCase())
-          )
-        );
+        project.tags.some((tag) =>
+          tag.toLowerCase().includes(selectedCategory.toLowerCase())
+        )
+      );
 
   return (
     <div className="min-h-screen pt-20 pb-20">
-      {/* Hero section */}
-      <section className="py-20 bg-gradient-to-br from-blue-50 to-cyan-50 dark:from-blue-950/20 dark:to-cyan-950/20">
-        <div className="container max-w-4xl">
-          <h1 className="text-5xl md:text-6xl font-bold mb-6">My Projects</h1>
-          <p className="text-xl text-foreground/70">
-            A collection of my data analysis and visualization projects focusing
-            on exploratory data analysis and business intelligence.
-          </p>
-        </div>
-      </section>
+      <PageHero
+        title="My Projects"
+        description="A collection of my data analysis and visualization projects focusing on exploratory data analysis and business intelligence."
+      />
 
       {/* Main content */}
       <section className="py-20">
@@ -118,11 +112,10 @@ export default function Projects()
               <button
                 key={category}
                 onClick={() => setSelectedCategory(category)}
-                className={`px-6 py-2 rounded-full font-medium smooth-transition ${
-                  selectedCategory === category
-                    ? "bg-accent text-accent-foreground shadow-medium"
-                    : "bg-card text-foreground hover:bg-muted border border-border"
-                }`}
+                className={`px-6 py-2 rounded-full font-medium smooth-transition ${selectedCategory === category
+                  ? "bg-accent text-accent-foreground shadow-medium"
+                  : "bg-card text-foreground hover:bg-muted border border-border"
+                  }`}
               >
                 {category}
               </button>
@@ -158,7 +151,7 @@ export default function Projects()
                     {project.tags.map((tag) => (
                       <span
                         key={tag}
-                        className="px-3 py-1 bg-purple-100 dark:bg-purple-900/30 text-purple-700 dark:text-purple-300 text-xs rounded-full font-medium"
+                        className="px-3 py-1 bg-accent/10 text-foreground text-xs rounded-full font-medium"
                       >
                         {tag}
                       </span>
@@ -184,18 +177,21 @@ export default function Projects()
                         </Button>
                       </a>
                     )}
+                    {project.github && (
+                      <Button asChild variant="outline" size="sm" className="flex-1 gap-2">
+                        <a href={project.github} target="_blank" rel="noopener noreferrer">
+                          <Github className="w-4 h-4" />
+                          Code
+                        </a>
+                      </Button>
+                    )}
                     {project.demo && (
-                      <a
-                        href={project.demo}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="flex-1"
-                      >
-                        <Button size="sm" className="w-full gap-2">
+                      <Button asChild size="sm" className="flex-1 gap-2">
+                        <a href={project.demo} target="_blank" rel="noopener noreferrer">
                           <ExternalLink className="w-4 h-4" />
                           Demo
-                        </Button>
-                      </a>
+                        </a>
+                      </Button>
                     )}
                   </div>
                 </div>
